@@ -129,3 +129,22 @@ Successfully established SSH sessions to both switches and performed remote conf
 ## Project Purpose
 
 This project was developed to strengthen my practical networking and troubleshooting skills while preparing for the Cisco CCNA certification and pursuing an entry-level IT or networking position. It simulates common network configuration, verification, and remote management tasks performed in enterprise networking environments.
+## Configuration and Verification Screenshots
+
+### EtherChannel and LACP
+![EtherChannel Verification](Screenshots/EtherChannel-LACP-Verification.png)
+
+### OSPF Dynamic Routing
+![OSPF Verification](Screenshots/OSPF-Routing-Verification.png)
+
+### DHCP Address Assignment
+![DHCP Verification](Screenshots/DHCP-Verification.png)
+
+### NOC Remote Management – SW1
+![SSH SW1](Screenshots/NOC-SSH-SW1-Verification.png)
+
+### NOC Remote Management – SW2
+![SSH SW2](Screenshots/NOC-SSH-Verification.png)
+
+### Wireless and End-to-End Connectivity
+![Wireless Connectivity](Screenshots/Wireless-End-to-End-Verification.png)
