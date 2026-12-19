@@ -34,6 +34,7 @@ Gig0/1 is trunking with 802.1Q and carrying VLAN 10, and it is SW2's root port.
 
 ### Connectivity test
 PC1 successfully pinged 192.168.10.20 with 0% packet loss.
+
 ![Ping test](screenshots/08-post-failover-ping.png)
 
 ## Troubleshooting and Resolution
